@@ -1,0 +1,27 @@
+:root {
+    --white: #ffffff;
+    --black: black;
+    --purple: #6200ff;
+    --gray300:#c4c4cc;
+    --gray600:#323238;
+    --gray800:#202024;
+    --gray300:#8d8d99;
+    --gray500:(#505059);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: var(--gray800);
+    color: var(--white);
+    -webkit-font-smoothing: antialiased;
+}
+body,input,textarea,button{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-size: 1rem;
+}
