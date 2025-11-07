@@ -2,5 +2,44 @@
     background: var(--purple);
     display: flex;
     padding: 1.25rem 0;
-    justify-content: center;
+    justify-content: space-around; 
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+.nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navLink {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+.navLink:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; 
+        gap: 0.5rem;
+        padding: 1rem 0;
+    }
+    .logo {
+        font-size: 1.25rem; 
+    }
+    .nav {
+        gap: 0.8rem;
+    }
+    .navLink {
+        font-size: 0.9rem;
+    }
 }

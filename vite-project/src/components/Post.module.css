@@ -1,13 +1,14 @@
+
 .post{  
-   background: var(--gray600);
-   border-radius: 8px;
-   padding: 2.5rem;
+    background: var(--gray600);
+    border-radius: 8px;
+    padding: 2.5rem;
 }
-.post + .post{ 
+.post + .post{  
     margin-top: 2rem;
 }
 .content{
-    line-height: 1,6 ;
+    line-height: 1.6; 
     color: var(--gray300);
     margin-top: 1.5rem;
 }
@@ -33,13 +34,42 @@
     align-items: center;
     gap: 1rem;
 }
-.author info strong{
+.authorInfo strong{ 
     display: flex;
     flex-direction: column;
+    color: var(--white);
+    line-height: 1.6;
+}
+.authorInfo span{ 
+    font-size: 0.875rem;
     color: var(--gray300);
     line-height: 1.6;
 }
-.author info span{
-   
-   line-height: 1.6;
+
+
+
+
+@media (max-width: 768px) {
+    .post {
+        padding: 1.5rem;
+    }
+    .post > header {
+        flex-direction: column; 
+        align-items: flex-start;
+        gap: 0.8rem; 
+    }
+    .post time {
+        font-size: 0.8rem; 
+        text-align: left;
+        width: 100%;
+    }
+    .authorInfo strong {
+        font-size: 1rem;
+    }
+    .authorInfo span {
+        font-size: 0.8rem;
+    }
+    .content p, .content a {
+        font-size: 0.9rem; 
+    }
 }

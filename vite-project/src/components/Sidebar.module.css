@@ -1,33 +1,32 @@
 
-
 .sidebar{
-   background: var(--gray600);
-   border-radius: 8px;
-   overflow: hidden;
+    background: var(--gray600);
+    border-radius: 8px;
+    overflow: hidden;
 }
 .cover{
-   height: 72px;
-   width: 100%;
-   object-fit: cover;
+    height: 72px;
+    width: 100%;
+    object-fit: cover;
 }
 .profile{
     display: flex;
     flex-direction: column;
     align-items: center;
-
     
+    margin-top: -2rem; 
 }
 .sidebar footer{
     border-top: 1px solid var(--gray300);
-   margin-top: 1.5rem;
-   padding: 1.5rem 2rem 2rem;
+    margin-top: 1.5rem;
+    padding: 1.5rem 2rem 2rem;
 
 }
 .sidebar footer a{
     width: 100%;
     background: transparent;
     color: var(--white);
-    border: 1px solid green;    
+    border: 1px solid green;     
     border-radius: 8px ;
     height: 50px;
     font-weight: bold;
@@ -59,4 +58,21 @@
     .sidebar footer a:hover{
         background: green;
         color: var(--purple);
-    }   
+    } 
+
+
+@media (max-width: 768px) {
+    .sidebar {
+        margin-bottom: 1.5rem; 
+    }
+    .profile {
+        padding-bottom: 1.5rem; 
+    }
+    .sidebar footer {
+        padding: 1rem 1.5rem 1.5rem; 
+    }
+    .sidebar footer a {
+        height: 40px; 
+        font-size: 0.9rem; 
+    }
+}

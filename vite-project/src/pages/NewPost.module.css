@@ -1,0 +1,95 @@
+
+.container {
+  max-width: 70rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.container h2 {
+    margin-bottom: 2rem;
+    color: var(--white);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: var(--gray600);
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: var(--gray300);
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--gray800);
+  border-radius: 4px;
+  background: var(--gray800);
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.formGroup textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form button {
+  padding: 1rem 1.5rem;
+  background: green; 
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form button:hover:not(:disabled) {
+  background: #00b37e; 
+}
+
+.form button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.message {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(0, 128, 0, 0.2);
+    color: green;
+    border-radius: 4px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .container h2 {
+        font-size: 1.5rem; 
+        text-align: center;
+        margin-bottom: 1.5rem;
+        margin-top: 1rem;
+    }
+    .form {
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+    .formGroup label,
+    .formGroup input,
+    .formGroup textarea,
+    .form button {
+        font-size: 0.9rem;
+    }
+    .form button {
+        padding: 0.8rem 1.2rem;
+        height: auto;
+    }
+}
